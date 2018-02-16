@@ -63,7 +63,7 @@ val drinkProducer: Producer<Drink> = adapter.adapt<CoffeeMachine, CoffeeMaker>(c
 We heavily recommend the `Adapter interface`, but you can also write concrete adapters (if you think that it fits better for the purpose), but these adapters should extend `Adapter<T>` or `AdapterBase<T>`, to register them in the system you should do:
 
 ```kotlin
-adapters.register<common.CoffeeMaker, platform.a.CoffeeMachine>() { (adaptee, manager) -> 
+adapters.register<common.CoffeeMaker, platform.a.CoffeeMachine>() { adaptee, manager -> 
   // Invoke adapter constructor or factory method, the adaptee is the instance to adapt and
   // the manager is the AdapterManager instance that invoked this factory function
 }
