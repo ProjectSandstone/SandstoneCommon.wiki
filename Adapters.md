@@ -1,5 +1,3 @@
-Sandstone commonly uses adapter pattern in the platform implementation layer. The project that helps this work is [AdapterHelper](https://github.com/JonathanxD/AdapterHelper).
-
 Adapter pattern is used to wrap **platform types** and adapt them to **Sandstone types**. SandstoneCommon uses [AdapterHelper](https://github.com/JonathanxD/AdapterHelper) as the helper of Adapter classes, the work of this project is to implement classes, adapter caching, adapter factory and type conversion (such as `Text` conversion).
 
 ## Adapter interface
@@ -51,7 +49,7 @@ adapters.registerConverter<platform.a.Drink, common.Drink>(DrinkConverter)
 adapters.register(fromInterface<CoffeMachineAdapter, common.CoffeeMaker, platform.a.CoffeeMachine>())
 ```
 
-We heavily recommend you to register all converters first and then all adapters.
+The convention is to register all converters before all adapters.
 
 ### Using
 
