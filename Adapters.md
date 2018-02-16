@@ -49,7 +49,7 @@ adapters.registerConverter<platform.a.Drink, common.Drink>(DrinkConverter)
 adapters.register(fromInterface<CoffeMachineAdapter, common.CoffeeMaker, platform.a.CoffeeMachine>())
 ```
 
-The convention is to register all converters before all adapters.
+**Obs: The convention is to register all converters before all adapters.**
 
 ### Using
 
