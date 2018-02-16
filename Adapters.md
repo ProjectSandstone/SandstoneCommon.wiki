@@ -71,4 +71,4 @@ adapters.register<common.CoffeeMaker, platform.a.CoffeeMachine>() { adaptee, man
 
 ## Adaptation or conversion
 
-Conversion should be used when the type that is being converted is a Data Type (e.g `Text`, `Location`), in other hand, adaptation is more used in game objects (such as entities, blocks, item, world).
+Conversion should be used when the type that is being converted is a Data Type (e.g `Text`, `Location`), in other hand, adaptation is more used in game objects (such as entities, blocks, items, world).
